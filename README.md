@@ -72,7 +72,6 @@ and ship most work as static web apps you can open in the browser without instal
 | 📡 OpenSignal | 제조 데이터 수집 + MES/POP 학습, LOT 기반 AI 기준선 | Python, JS | [Live](https://metasongi.github.io/open-signal-monitor/) · [Code](https://github.com/MetaSonGi/open-signal-monitor) |
 | 🧪 MuJoCo 물리 실험실 | 물리 실험 14개를 해석해와 실시간 비교 | MuJoCo WASM | [Live](https://metasongi.github.io/mujoco-physics-lab/) · [Code](https://github.com/MetaSonGi/mujoco-physics-lab) |
 | 🤖 Robot Lab | 웹 로봇 제어·통신 실습 | MuJoCo, Three.js | [Live](https://metasongi.github.io/robot-lab/) · [Code](https://github.com/MetaSonGi/robot-lab) |
-| 🏆 HRD 데이터랩 | 한국산업인력공단 MCP 실시간 데이터 탐색 | MCP, Vercel 프록시 | [Live](https://metasongi.github.io/hrd-data-lab/) · [Code](https://github.com/MetaSonGi/hrd-data-lab) |
 
 전체 64개 프로젝트는 포트폴리오 허브에서 태그별로 볼 수 있습니다: **https://metasongi.github.io/**
 
@@ -89,7 +88,7 @@ and ship most work as static web apps you can open in the browser without instal
 
 ### [2026]
 - **웹 프로젝트 24종 기획·개발·배포** — GitHub Pages 기반 포트폴리오 운영
-  - 강의 플랫폼, 디지털트윈 시뮬레이터, 제조 데이터 분석 도구, HRD 공공데이터 탐색 등
+  - 강의 플랫폼, 디지털트윈 시뮬레이터, 제조 데이터 분석 도구 등
 - **메타송이 클래스** 강의 플랫폼 개발 — 실시간 화이트보드, 역할 기반 Firestore 보안 규칙
 
 ### [2024]
